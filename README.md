@@ -119,15 +119,6 @@ python main.py path/to/your/events.csv
 
 ## Usage
 
-### CSV Validation
-1. Navigate to the **CSV Validation** tab
-2. Click "Choose File" and select your CSV file
-3. Click "Validate Events"
-4. View the validation report with:
-   - Total events checked
-   - Total errors found
-   - Detailed error messages per event
-
 ### Sentiment Analysis
 1. Navigate to the **Sentiment Analysis** tab
 2. Enter or paste sports commentary text
@@ -194,4 +185,12 @@ Contributions are welcome! Please feel free to submit a Pull Request.
 This project is open source and available under the MIT License.
 
 ## Contact
-For questions or feedback, please open an issue on GitHub.
+For questions or feedback, please email me pranithaa910@gmail.com
+<img width="1915" height="844" alt="Screenshot 2026-02-08 114733" src="https://github.com/user-attachments/assets/4d6fe0b7-cc53-4593-980b-47ffa8db77ed" />
+<img width="1919" height="824" alt="Screenshot 2026-02-08 115351" src="https://github.com/user-attachments/assets/84de1296-1d06-4755-8c67-ebe33e7cb272" />
+<img width="1913" height="824" alt="Screenshot 2026-02-08 115440" src="https://github.com/user-attachments/assets/a8dd5d1d-b6be-445a-94ca-0256fed944e3" />
+<img width="1919" height="831" alt="Screenshot 2026-02-08 115457" src="https://github.com/user-attachments/assets/a6c009d4-52a5-42a6-8312-c6e886592f2b" />
+
+
+
+
