@@ -1,0 +1,11 @@
+event_id,match_id,event_type,player_id,minute
+1,M001,goal,P123,15
+2,M001,foul,P456,23
+3,M001,yellow_card,P789,30
+4,M001,invalid_type,P111,45
+5,M001,goal,,60
+6,M001,red_card,P456,150
+7,M001,substitution,P222,75
+8,M001,goal,P123,15
+9,M001,foul,P333,-5
+10,M001,goal,P555,90
